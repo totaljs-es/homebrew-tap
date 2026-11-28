@@ -2,6 +2,14 @@
 
 The apps of [the catalog](https://github.com/totaljs-es/totaljs-desktop) for the Mac, installed and kept up to date with [Homebrew](https://brew.sh).
 
+Homebrew asks you to say once that you trust a tap that is not its own:
+
+```bash
+brew trust totaljs-es/tap
+```
+
+Then install the app you want:
+
 ```bash
 brew install --cask totaljs-es/tap/<app>
 ```
