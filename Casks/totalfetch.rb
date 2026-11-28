@@ -2,8 +2,8 @@ cask "totalfetch" do
   version "0.1.1"
   sha256 "501438c3ed500c3c75ab55a9638356bc3abcd391ae013a08c5e342d4576bc5ac"
 
-  url "https://github.com/totaljs-es/totaljs-desktop/releases/download/" \
-      "totalfetch-v#{version}/TotalFetch-#{version}-mac.dmg"
+  url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalfetch-v#{version}/" \
+      "TotalFetch-#{version}-mac.dmg"
   name "TotalFetch"
   desc "Summary of your computer in your terminal, with your logo and colours"
   homepage "https://github.com/totaljs-es/totaljs-desktop/tree/main/totalfetch"

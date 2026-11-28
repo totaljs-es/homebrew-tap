@@ -2,8 +2,8 @@ cask "totalcode" do
   version "0.1.0"
   sha256 "18745c7d7f602fc3d3c432e09a371d91fb001e940071cb4ac8fca405a1b12ed6"
 
-  url "https://github.com/totaljs-es/totaljs-desktop/releases/download/" \
-      "totalcode-v#{version}/TotalCode-#{version}-mac.dmg"
+  url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalcode-v#{version}/" \
+      "TotalCode-#{version}-mac.dmg"
   name "TotalCode"
   desc "Total.js Code instances in windows of their own, with a local copy of files"
   homepage "https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcode"
