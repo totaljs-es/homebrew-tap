@@ -23,6 +23,38 @@ brew install --cask totaljs-es/tap/<app>
 | [TotalImages](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalimages) | `brew install --cask totaljs-es/tap/totalimages` |
 | [TotalSQL](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalsql) | `brew install --cask totaljs-es/tap/totalsql` |
 
-`brew upgrade` brings the new versions. The apps are signed and checked by Apple.
+The apps are signed and checked by Apple.
+
+## Day to day
+
+See the apps of the tap, and which ones you have:
+
+```bash
+brew search --cask totaljs-es/tap
+```
+
+Read about one before installing it:
+
+```bash
+brew info --cask totaljs-es/tap/<app>
+```
+
+Bring the new versions:
+
+```bash
+brew upgrade
+```
+
+Remove an app, keeping its settings in case it comes back:
+
+```bash
+brew uninstall --cask <app>
+```
+
+Remove it with everything it kept on your computer. Passwords in the keychain stay:
+
+```bash
+brew uninstall --cask --zap <app>
+```
 
 For Windows and Linux, and to report a problem, see [the catalog](https://github.com/totaljs-es/totaljs-desktop).
