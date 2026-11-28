@@ -30,7 +30,7 @@ The apps are signed and checked by Apple.
 See the apps of the tap, and which ones you have:
 
 ```bash
-brew search --cask totaljs-es/tap
+brew search totaljs-es
 ```
 
 Read about one before installing it:
