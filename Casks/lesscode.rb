@@ -2,10 +2,13 @@ cask "lesscode" do
   version "0.1.0"
   sha256 "b53009859aecd2a042ffeca6093d787ab2fd2dd78dcffbef885137413aad166e"
 
-  url "https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-v#{version}/LessCode-#{version}-mac.dmg"
+  url "https://github.com/totaljs-es/totaljs-desktop/releases/download/" \
+      "lesscode-v#{version}/LessCode-#{version}-mac.dmg"
   name "LessCode"
-  desc "Design and run Total.js flows on your computer, and let your AI build them with you through MCP"
+  desc "Design and run Total.js flows, with your AI building them through MCP"
   homepage "https://github.com/totaljs-es/totaljs-desktop/tree/main/lesscode"
+
+  depends_on :macos
 
   app "LessCode.app"
 
