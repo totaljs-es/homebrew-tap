@@ -5,7 +5,7 @@ cask "totalssh" do
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalssh-v#{version}/" \
       "TotalSSH-#{version}-mac.dmg"
   name "TotalSSH"
-  desc "terminal for your servers over SSH, with their sessions in tabs"
+  desc "Terminal for your servers over SSH, with their sessions in tabs"
   homepage "https://github.com/totaljs-es/totaljs-desktop/tree/main/totalssh"
 
   depends_on :macos
