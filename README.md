@@ -18,10 +18,12 @@ brew install --cask totaljs-es/tap/<app>
 | --- | --- |
 | [LessCode](https://github.com/totaljs-es/totaljs-desktop/tree/main/lesscode) | `brew install --cask totaljs-es/tap/lesscode` |
 | [TotalCode](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcode) | `brew install --cask totaljs-es/tap/totalcode` |
+| [TotalColor](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcolor) | `brew install --cask totaljs-es/tap/totalcolor` |
 | [TotalFetch](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalfetch) | `brew install --cask totaljs-es/tap/totalfetch` |
 | [TotalFiles](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalfiles) | `brew install --cask totaljs-es/tap/totalfiles` |
 | [TotalImages](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalimages) | `brew install --cask totaljs-es/tap/totalimages` |
 | [TotalSQL](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalsql) | `brew install --cask totaljs-es/tap/totalsql` |
+| [TotalSSH](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalssh) | `brew install --cask totaljs-es/tap/totalssh` |
 
 The apps are signed and checked by Apple.
 
