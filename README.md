@@ -17,6 +17,7 @@ brew install --cask totaljs-es/tap/<app>
 | App | Install |
 | --- | --- |
 | [LessCode](https://github.com/totaljs-es/totaljs-desktop/tree/main/lesscode) | `brew install --cask totaljs-es/tap/lesscode` |
+| [TotalAPI](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalapi) | `brew install --cask totaljs-es/tap/totalapi` |
 | [TotalCode](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcode) | `brew install --cask totaljs-es/tap/totalcode` |
 | [TotalColor](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcolor) | `brew install --cask totaljs-es/tap/totalcolor` |
 | [TotalEdit](https://github.com/totaljs-es/totaljs-desktop/tree/main/totaledit) | `brew install --cask totaljs-es/tap/totaledit` |
@@ -28,6 +29,7 @@ brew install --cask totaljs-es/tap/<app>
 | [TotalShot](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalshot) | `brew install --cask totaljs-es/tap/totalshot` |
 | [TotalSQL](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalsql) | `brew install --cask totaljs-es/tap/totalsql` |
 | [TotalSSH](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalssh) | `brew install --cask totaljs-es/tap/totalssh` |
+| [TotalTraffic](https://github.com/totaljs-es/totaljs-desktop/tree/main/totaltraffic) | `brew install --cask totaljs-es/tap/totaltraffic` |
 
 The apps are signed and checked by Apple.
 
