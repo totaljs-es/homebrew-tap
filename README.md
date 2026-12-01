@@ -19,6 +19,7 @@ brew install --cask totaljs-es/tap/<app>
 | [LessCode](https://github.com/totaljs-es/totaljs-desktop/tree/main/lesscode) | `brew install --cask totaljs-es/tap/lesscode` |
 | [TotalCode](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcode) | `brew install --cask totaljs-es/tap/totalcode` |
 | [TotalColor](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcolor) | `brew install --cask totaljs-es/tap/totalcolor` |
+| [TotalEdit](https://github.com/totaljs-es/totaljs-desktop/tree/main/totaledit) | `brew install --cask totaljs-es/tap/totaledit` |
 | [TotalFetch](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalfetch) | `brew install --cask totaljs-es/tap/totalfetch` |
 | [TotalFiles](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalfiles) | `brew install --cask totaljs-es/tap/totalfiles` |
 | [TotalImages](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalimages) | `brew install --cask totaljs-es/tap/totalimages` |
