@@ -5,7 +5,7 @@ cask "totallaunch" do
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totallaunch-v#{version}/" \
       "TotalLaunch-#{version}-mac.dmg"
   name "TotalLaunch"
-  desc "Open apps, files and commands, the clipboard and the calculator, with one shortcut"
+  desc "Apps, files, commands, the clipboard and sums, with one shortcut"
   homepage "https://github.com/totaljs-es/totaljs-desktop/tree/main/totallaunch"
 
   depends_on :macos
