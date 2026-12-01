@@ -1,6 +1,6 @@
 cask "totaledit" do
-  version "0.1.0"
-  sha256 "0cc1a6c9bbdf8c45cc483ff5e034f9680ffdfc504975c1192cbd054ffeed240d"
+  version "0.1.1"
+  sha256 "982e63fd10022751d5f449e6fbede2416cdcd613f65ac97457c6250646476b3a"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totaledit-v#{version}/" \
       "TotalEdit-#{version}-mac.dmg"
