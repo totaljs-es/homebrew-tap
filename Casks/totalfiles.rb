@@ -1,11 +1,11 @@
 cask "totalfiles" do
-  version "0.1.3"
-  sha256 "d1a0b2bbbc234904c090a65ebfe896d3c99daf999bcb98b2b6cff8881209f25e"
+  version "0.2.0"
+  sha256 "14d48eb7dba5745cac1f646f64eb631ebfdd98df16d8da318eb577e0e44a90ae"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalfiles-v#{version}/" \
       "TotalFiles-#{version}-mac.dmg"
   name "TotalFiles"
-  desc "Browse local folders and publish selected files over SSH"
+  desc "Two panels for your folders and your servers over SFTP, FTP, S3 and WebDAV"
   homepage "https://github.com/totaljs-es/totaljs-desktop/tree/main/totalfiles"
 
   depends_on :macos

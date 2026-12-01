@@ -1,6 +1,6 @@
 cask "totalfetch" do
-  version "0.1.2"
-  sha256 "41622ebff798d2e5abf4666e7202ce2c2aff7ebb4fc22554f6b61f2b96530ef1"
+  version "0.1.3"
+  sha256 "931f3fdc4e33a438bfaffc70b8b6132ab0f155f91fec28c8c271e67cb7d4de13"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalfetch-v#{version}/" \
       "TotalFetch-#{version}-mac.dmg"

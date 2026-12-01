@@ -1,6 +1,6 @@
 cask "totalimages" do
-  version "0.1.1"
-  sha256 "02449ddea983099bf7a4b593188870358c8993104c649cd9adadfebed780ab9c"
+  version "0.1.2"
+  sha256 "ae34bca1c1dc25003af84b5c7c01ff5f209577ba432ff9781c923dfa837d1638"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalimages-v#{version}/" \
       "TotalImages-#{version}-mac.dmg"
