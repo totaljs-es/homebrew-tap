@@ -1,6 +1,6 @@
 cask "totalquit" do
-  version "0.1.2"
-  sha256 "b8726d55a852d83f94c2186ce2b7a39e886a3059de2d5f4a7d9d650f880522fd"
+  version "0.1.3"
+  sha256 "116e6b6fcd57fe181324f0c21d2a1a7b0171f19ddeb0c4d20517aa2f2c944723"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalquit-v#{version}/" \
       "TotalQuit-#{version}-mac.dmg"

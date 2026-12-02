@@ -1,6 +1,6 @@
 cask "totaltraffic" do
-  version "0.1.0"
-  sha256 "7bf72ba74c435ab6a45ef63320bcb8a35da74249c33d1901fc8f21ea166106e8"
+  version "0.1.1"
+  sha256 "60e7a47deabec2f9e6c90f214033010fea54fc0ef6ccf77553b226693852880b"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totaltraffic-v#{version}/" \
       "TotalTraffic-#{version}-mac.dmg"

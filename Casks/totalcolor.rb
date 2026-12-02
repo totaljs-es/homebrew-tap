@@ -1,6 +1,6 @@
 cask "totalcolor" do
-  version "0.1.0"
-  sha256 "0ad853e4c35df181d59d08c97aee54200322c0e3b41cd6a1ca557e1ef5f3d19a"
+  version "0.1.1"
+  sha256 "048e88c3b5b212418700d5afb42424752201a0606ca20a2cff5075a49d8b41e0"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalcolor-v#{version}/" \
       "TotalColor-#{version}-mac.dmg"

@@ -1,6 +1,6 @@
 cask "totalssh" do
-  version "0.1.0"
-  sha256 "608c968095ee65b720475643df9cb13f9cc119419395d95aecaedf469511e5cd"
+  version "0.1.1"
+  sha256 "5346a57a6d5e235432f7ba29a70a1b1752ddbf145bd1d2681c66fc257343ae45"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalssh-v#{version}/" \
       "TotalSSH-#{version}-mac.dmg"

@@ -1,6 +1,6 @@
 cask "totallaunch" do
-  version "0.1.1"
-  sha256 "a62a56f0e22897a3a878aabfef1768a42d2668ff8acabcc6c055f1f6da34a8c0"
+  version "0.1.2"
+  sha256 "2209244e83784fc507dc8e3529a7d2bbc3b59b5c05b4bffa008c3326ac3db162"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totallaunch-v#{version}/" \
       "TotalLaunch-#{version}-mac.dmg"

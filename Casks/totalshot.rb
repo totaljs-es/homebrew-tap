@@ -1,6 +1,6 @@
 cask "totalshot" do
-  version "0.1.1"
-  sha256 "4d653e58ca02aea5f314ada005d0db0aab0608a519b0b1df7986324fc3c3e757"
+  version "0.1.2"
+  sha256 "641b544f3bf892d58d04852247c5d64bae868855dacb9fadbc64006b9789616d"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalshot-v#{version}/" \
       "TotalShot-#{version}-mac.dmg"

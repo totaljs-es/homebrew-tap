@@ -1,6 +1,6 @@
 cask "lesscode" do
-  version "0.1.3"
-  sha256 "e239c7e5e6142f21d24c233167953988491992934b9dc6669bd4766306aead94"
+  version "0.1.4"
+  sha256 "550342db7c919e7b082e9c7c940e710263f1f762c9099e853c25da045aa252a8"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/lesscode-v#{version}/" \
       "LessCode-#{version}-mac.dmg"
