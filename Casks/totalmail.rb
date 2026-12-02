@@ -1,6 +1,6 @@
 cask "totalmail" do
-  version "0.1.1"
-  sha256 "dc6b3b4340c1eae5eb2602e89300062221361a74c357dd1d2d0861351a9de78d"
+  version "0.1.2"
+  sha256 "1ce280bfef6737dc94e809e74939af9dfca36ce00196670f87b59dd804adcb9f"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalmail-v#{version}/" \
       "TotalMail-#{version}-mac.dmg"
