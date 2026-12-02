@@ -25,6 +25,7 @@ brew install --cask totaljs-es/tap/<app>
 | [TotalFiles](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalfiles) | `brew install --cask totaljs-es/tap/totalfiles` |
 | [TotalImages](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalimages) | `brew install --cask totaljs-es/tap/totalimages` |
 | [TotalLaunch](https://github.com/totaljs-es/totaljs-desktop/tree/main/totallaunch) | `brew install --cask totaljs-es/tap/totallaunch` |
+| [TotalMail](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalmail) | `brew install --cask totaljs-es/tap/totalmail` |
 | [TotalQuit](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalquit) | `brew install --cask totaljs-es/tap/totalquit` |
 | [TotalShot](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalshot) | `brew install --cask totaljs-es/tap/totalshot` |
 | [TotalSQL](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalsql) | `brew install --cask totaljs-es/tap/totalsql` |
