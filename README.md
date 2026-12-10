@@ -18,6 +18,7 @@ brew install --cask totaljs-es/tap/<app>
 | --- | --- |
 | [LessCode](https://github.com/totaljs-es/totaljs-desktop/tree/main/lesscode) | `brew install --cask totaljs-es/tap/lesscode` |
 | [TotalAPI](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalapi) | `brew install --cask totaljs-es/tap/totalapi` |
+| [TotalChat](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalchat) | `brew install --cask totaljs-es/tap/totalchat` |
 | [TotalCode](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcode) | `brew install --cask totaljs-es/tap/totalcode` |
 | [TotalColor](https://github.com/totaljs-es/totaljs-desktop/tree/main/totalcolor) | `brew install --cask totaljs-es/tap/totalcolor` |
 | [TotalEdit](https://github.com/totaljs-es/totaljs-desktop/tree/main/totaledit) | `brew install --cask totaljs-es/tap/totaledit` |
