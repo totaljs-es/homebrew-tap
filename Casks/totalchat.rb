@@ -1,6 +1,6 @@
 cask "totalchat" do
-  version "0.1.0"
-  sha256 "1ba82fc5a47973c6ad46ec96624f671ea09218152fa21a79849279e5ae8ccafa"
+  version "0.1.1"
+  sha256 "7ab51304dadb56d2f86cc9ab6026df2b5f1188cd94059d3f1f5f55f7aeb35487"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalchat-v#{version}/" \
       "TotalChat-#{version}-mac.dmg"
