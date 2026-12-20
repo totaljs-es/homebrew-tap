@@ -1,6 +1,6 @@
 cask "totalcode" do
-  version "0.1.3"
-  sha256 "613f0c4cf01eb291105c09c340ea69ba4e2e48d0e9c8425124e7d00363aa81ac"
+  version "0.1.4"
+  sha256 "4f9692758024a9a52f8bb7579307ce9c95472917eaf20a5a73b85ade825ac14e"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalcode-v#{version}/" \
       "TotalCode-#{version}-mac.dmg"
