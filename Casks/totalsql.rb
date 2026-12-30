@@ -1,6 +1,6 @@
 cask "totalsql" do
-  version "0.1.4"
-  sha256 "614180f1aea34daafb6af4daa6d43030dc0102d31006391fbe3de809b3bcee23"
+  version "0.1.5"
+  sha256 "e6f5b1320154cbf5f1f93fe4339e4bc6ebbd7b6e10f4c1d05ee4dc287c2f4b0e"
 
   url "https://github.com/totaljs-es/totaljs-desktop/releases/download/totalsql-v#{version}/" \
       "TotalSQL-#{version}-mac.dmg"
